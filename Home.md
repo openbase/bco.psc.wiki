@@ -5,8 +5,8 @@
 ### Maven Artifact
 ```xml
 <dependency>
-    <groupId>org.openbase.bc</groupId>
+    <groupId>org.openbase.bco</groupId>
     <artifactId>psc</artifactId>
-    <version>1.4-alpha</version>
+    <version>[1.5,1.6-alpha)</version>
 </dependency>
 ```
