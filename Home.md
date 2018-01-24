@@ -1,6 +1,6 @@
 ## BCO Pointing Smart Control Wiki
-[![Build Status](https://travis-ci.org/openbase/bco.pointing-smart-control.svg?branch=master)](https://travis-ci.org/openbase/bco.pointing-smart-control?branch=master)
-[![Build Status](https://travis-ci.org/openbase/bco.pointing-smart-control.svg?branch=latest-stable)](https://travis-ci.org/openbase/bco.pointing-smart-control?branch=latest-stable)
+[![Build Status](https://travis-ci.org/openbase/bco.psc.svg?branch=master)](https://travis-ci.org/openbase/bco.pointing-smart-control?branch=master)
+[![Build Status](https://travis-ci.org/openbase/bco.psc.svg?branch=latest-stable)](https://travis-ci.org/openbase/bco.pointing-smart-control?branch=latest-stable)
 
 ### Maven Artifact
 ```xml
